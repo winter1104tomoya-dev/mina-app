@@ -1,0 +1,47 @@
+:root {
+  font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", Meiryo, system-ui, sans-serif;
+  color: #23345e;
+  background: #f2efff;
+  font-weight: 700;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 30rem); margin-inline: auto; padding-block: 1.25rem 2rem; }
+a { color: #49389a; }
+h1 { font-size: clamp(1.9rem, 7vw, 3rem); line-height: 1.2; margin: .75rem 0 .4rem; }
+p { margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 1.3rem 0 .55rem; }
+.practice {
+  padding: .75rem;
+  border: 1px solid #cec4f1;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 .35rem 0 #ded6f8;
+}
+.paper {
+  max-width: min(100%, max(12rem, 52svh));
+  margin-inline: auto;
+  background: #fffcf2;
+  border: 1px solid #e0d6b6;
+  border-radius: .75rem;
+  overflow: hidden;
+}
+canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; }
+.controls, .letters { display: grid; gap: .45rem; }
+.controls { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: .75rem; }
+.letters { grid-template-columns: repeat(auto-fit, minmax(2.75rem, 1fr)); }
+button {
+  min-height: 2.75rem;
+  padding: .3rem;
+  border: 1px solid #ada0dc;
+  border-radius: .65rem;
+  background: #f9f7ff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.letters button { font-size: 1.2rem; }
+#next, button[aria-pressed="true"] { background: #5541a7; color: #fff; border-color: #5541a7; }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 3px solid #9b4207; outline-offset: 2px; }
+#status { margin: .65rem 0 0; min-height: 1.5em; text-align: center; }
